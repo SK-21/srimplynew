@@ -977,3 +977,33 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   .tiers li, .tiers li:first-child, .tiers li:nth-child(3) { border-left: 0; padding: 22px 0; text-align: center; }
   .tiers li:nth-child(n+2) { border-top: 1px solid var(--line); }
 }
+
+/* Six tiers: two rows of three; two columns on phones */
+.tiers li:nth-child(3n+1) { border-left: 0; padding-left: 0; }
+.tiers li:nth-child(n+4) { border-top: 1px solid var(--line); }
+@media (max-width: 900px) {
+  .tiers li:nth-child(3n+1) { border-left: 0; padding-left: 0; }
+  .tiers li:nth-child(n+4) { border-top: 1px solid var(--line); }
+}
+@media (max-width: 640px) {
+  .tiers { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tiers li, .tiers li:first-child, .tiers li:nth-child(3), .tiers li:nth-child(3n+1) { border-left: 0; border-top: 0; padding: 22px 8px; text-align: center; }
+  .tiers li:nth-child(even) { border-left: 1px solid var(--line); }
+  .tiers li:nth-child(n+3) { border-top: 1px solid var(--line); }
+}
+
+/* Contact band: email sits small beside address and hours */
+.contact-band .contact-facts { margin-top: clamp(40px, 5vw, 72px); }
+.fact-link { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.fact-link:hover, .fact-link:focus-visible { color: var(--ink); }
+@media (max-width: 640px) {
+  .contact-band .contact-facts { gap: 22px; }
+  .fact-link { display: inline-block; min-height: 40px; line-height: 40px; }
+}
+
+/* Phones: footer links centred under their headings */
+@media (max-width: 640px) {
+  .footer-col, .footer-col ul, .footer-col li { text-align: center; }
+  .footer-col a { display: block; }
+  .footer-col ul { padding: 0; align-items: center; }
+}
