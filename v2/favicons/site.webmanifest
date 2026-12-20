@@ -1,0 +1,11 @@
+{
+  "name": "Srimply Media",
+  "short_name": "Srimply",
+  "description": "Online reputation management for founders, investors and executives. Since 2017.",
+  "icons": [{"src": "favicon.svg", "sizes": "any", "type": "image/svg+xml"}],
+  "theme_color": "#000000",
+  "background_color": "#f2f3f9",
+  "display": "standalone",
+  "start_url": "/",
+  "scope": "/"
+}
