@@ -21,7 +21,7 @@
   if (shot) {
     const fit = () => {
       const phone = shot.classList.contains("shot-hero") && matchMedia("(max-width: 640px)").matches;
-      const W = phone ? 420 : Number(shot.dataset.w || 1040);
+      const W = phone ? 600 : Number(shot.dataset.w || 1040);
       const w = shot.clientWidth || shot.parentElement.clientWidth;
       const s = Math.min(1, w / W);
       shot.style.setProperty("--s", String(phone ? s : Math.max(s, w < 600 ? 0.56 : s)));
