@@ -964,3 +964,16 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   .shot-hero .gw { height: 480px; }
   .shot.shot-hero { height: calc(480px * var(--s)); }
 }
+
+/* Three tiers (Sequoia, a16z, Fortune 500) */
+.tiers { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 900px) {
+  .tiers { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .tiers li:nth-child(3) { border-left: 1px solid var(--line); padding-left: 24px; }
+  .tiers li:nth-child(n+3) { border-top: 0; }
+}
+@media (max-width: 640px) {
+  .tiers { grid-template-columns: 1fr; }
+  .tiers li, .tiers li:first-child, .tiers li:nth-child(3) { border-left: 0; padding: 22px 0; text-align: center; }
+  .tiers li:nth-child(n+2) { border-top: 1px solid var(--line); }
+}
