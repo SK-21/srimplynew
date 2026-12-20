@@ -1,27 +1,11 @@
 {
-    "name": "Srimply - Digital Reputation Infrastructure",
-    "short_name": "Srimply",
-    "description": "Build systematic digital reputation infrastructure for modern leaders",
-    "icons": [
-        {
-            "src": "favicon-16x16.png",
-            "sizes": "16x16",
-            "type": "image/png"
-        },
-        {
-            "src": "favicon-32x32.png",
-            "sizes": "32x32",
-            "type": "image/png"
-        },
-        {
-            "src": "apple-touch-icon.png",
-            "sizes": "180x180",
-            "type": "image/png"
-        }
-    ],
-    "theme_color": "#1a1a1a",
-    "background_color": "#ffffff",
-    "display": "standalone",
-    "start_url": "/",
-    "scope": "/"
+  "name": "Srimply Media",
+  "short_name": "Srimply",
+  "description": "Reputation for founders, investors and executives.",
+  "icons": [{"src": "favicon.svg", "sizes": "any", "type": "image/svg+xml"}],
+  "theme_color": "#2230e6",
+  "background_color": "#f2f3f9",
+  "display": "standalone",
+  "start_url": "/",
+  "scope": "/"
 }
