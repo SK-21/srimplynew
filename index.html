@@ -30,8 +30,8 @@
 {"@context":"https://schema.org","@type":"Organization","name":"Srimply Media","url":"https://srimply.com/","email":"contact@srimply.com","foundingDate":"2017","description":"Srimply Media gets founders, investors and executives verified on Google, so the first thing people see when they search your name is you. Since 2017.","address":{"@type":"PostalAddress","streetAddress":"37th Level, Salesforce Tower, 415 Mission St","addressLocality":"San Francisco","addressRegion":"CA","postalCode":"94105","addressCountry":"US"},"sameAs":["https://instagram.com/srimplymedia"]}
 </script>
 </head>
-<body>
-<header class="hero">
+<body class="v-a">
+<header class="hero hero-split">
   <nav class="nav wrap" aria-label="Main">
   <a class="brand" href="index.html" aria-label="Srimply home"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="currentColor"/><path d="M21.5 10.2a7.2 7.2 0 1 0-3.6 13" fill="none" stroke="var(--mark-ink, #2230e6)" stroke-width="3.4" stroke-linecap="round"/><circle cx="21.6" cy="10.4" r="1.9" fill="var(--mark-ink, #2230e6)"/></svg><span>Srimply</span></a>
   <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><svg viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/></svg></button>
@@ -42,26 +42,21 @@
     <a class="nav-cta" href="mailto:contact@srimply.com">Email us</a>
   </div>
 </nav>
-  <div class="wrap hero-inner">
-    <h1 class="display hero-title">Get verified on&nbsp;Google.</h1>
-    <p class="lede hero-lede">When someone searches your name, the first thing they should see is you: your photo, your title and your links, in one verified panel at the top of Google. We make that happen for founders, investors and executives.</p>
+  <div class="wrap hero-inner hero-grid">
+    <div class="hero-copy">
+      <h1 class="display hero-title">Get verified on&nbsp;Google.</h1>
+    <p class="lede hero-lede">Srimply Media builds and protects the reputations of founders, investors and executives at the world's most ambitious companies. Since 2017.</p>
     <div class="hero-actions">
       <a class="btn btn-ultra" href="mailto:contact@srimply.com">Get verified <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       <a class="text-link" href="services.html">How it works</a>
     </div>
-  </div>
-</header>
-
-<main>
-<section class="section demo" aria-labelledby="demo-title">
-  <div class="wrap demo-inner">
-    <h2 class="h2" id="demo-title">Same search.<br>A different first impression.</h2>
-    <p class="body">This is Ari before and after working with us. Same person, same name, same search.</p>
-    <div class="serp-toggle" role="tablist" aria-label="Compare search results">
-      <button role="tab" id="tab-before" aria-controls="set-before" aria-selected="true" type="button">Before</button>
-      <button role="tab" id="tab-with" class="with" aria-controls="set-with" aria-selected="false" type="button" tabindex="-1">Verified</button>
     </div>
-    <figure class="shot" aria-label="Illustration: a Google search for an example founder, Ari Mehta, before and after a verified profile.">
+    <div class="hero-demo">
+      <div class="serp-toggle" role="tablist" aria-label="Compare search results for Ari">
+        <button role="tab" id="tab-before" aria-controls="set-before" aria-selected="true" type="button">Before</button>
+        <button role="tab" id="tab-with" class="with" aria-controls="set-with" aria-selected="false" type="button" tabindex="-1">Verified</button>
+      </div>
+      <figure class="shot shot-hero" data-w="900" data-h="800" aria-label="Illustration: a Google search for an example founder, Ari Mehta, before and after a verified profile.">
       <div class="gw">
         <div class="gw-top">
           <div class="gw-dots" aria-hidden="true"><i></i><i></i><i></i></div>
@@ -95,7 +90,7 @@
               </div>
               <aside class="gw-side" style="--i:3">
                 <p class="side-h">About</p>
-                <dl class="about"><div><dt>Born</dt><dd>14 March 1990 (age 36 years), <u>Pune, India</u></dd></div><div><dt>Company</dt><dd><u>Northwind Labs</u> (2019)</dd></div></dl>
+                <dl class="about"><div><dt>Born</dt><dd>14 March 1990 (age 36 years), <u>Austin, Texas</u></dd></div><div><dt>Company</dt><dd><u>Northwind Labs</u> (2019)</dd></div></dl>
                 <p class="feedback">Feedback</p>
                 <p class="side-h">Profiles</p>
                 <div class="profiles"><span><i class="ico ico-li">in</i>LinkedIn<em>›</em></span><span><i class="ico ico-x">X</i>X (Twitter)<em>›</em></span><span><i class="ico ico-ig"></i>Instagram<em>›</em></span></div>
@@ -105,10 +100,12 @@
         </div>
       </div>
     </figure>
-    <p class="serp-caption">Ari is an example founder, not a real person.</p>
+      <p class="serp-caption">Ari, an example founder: same name, same search.</p>
+    </div>
   </div>
-</section>
+</header>
 
+<main>
 <section class="section principles grain" aria-labelledby="principles-title">
   <div class="wrap">
     <div class="section-head">
@@ -133,7 +130,7 @@
     </div>
     <ul class="includes">
       <li class="include"><div class="include-pv" aria-hidden="true"><div class="pv pv-head"><img src="img/people/ari.jpg" alt=""><div><p class="pv-name">Ari Mehta</p><p class="pv-sub">Founder and CEO</p></div></div></div><h3 class="include-name">Your photo and title</h3><p>The right face and the right role, the first thing people see.</p></li>
-      <li class="include"><div class="include-pv" aria-hidden="true"><div class="pv pv-about"><p class="side-h">About</p><dl class="about"><div><dt>Born</dt><dd>14 March 1990, <u>Pune</u></dd></div><div><dt>Company</dt><dd><u>Northwind Labs</u></dd></div></dl></div></div><h3 class="include-name">A clear summary</h3><p>The key facts about you, short and correct, in one place.</p></li>
+      <li class="include"><div class="include-pv" aria-hidden="true"><div class="pv pv-about"><p class="side-h">About</p><dl class="about"><div><dt>Born</dt><dd>14 March 1990, <u>Austin</u></dd></div><div><dt>Company</dt><dd><u>Northwind Labs</u></dd></div></dl></div></div><h3 class="include-name">A clear summary</h3><p>The key facts about you, short and correct, in one place.</p></li>
       <li class="include"><div class="include-pv" aria-hidden="true"><div class="pv pv-profiles"><p class="side-h">Profiles</p><div class="profiles"><span><i class="ico ico-li">in</i>LinkedIn<em>›</em></span><span><i class="ico ico-x">X</i>X (Twitter)<em>›</em></span></div></div></div><h3 class="include-name">Your official links</h3><p>LinkedIn, X and Instagram, the real ones, together.</p></li>
       <li class="include"><div class="include-pv" aria-hidden="true"><div class="pv pv-strip"><img src="img/people/ari-bw.jpg" alt=""><img src="img/people/ari.jpg" alt=""><img src="img/people/ari-close.jpg" alt=""></div></div><h3 class="include-name">Verified as you</h3><p>You claim the profile as its owner, so it stays accurate as things change.</p></li>
     </ul>

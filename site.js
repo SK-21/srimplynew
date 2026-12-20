@@ -20,8 +20,9 @@
   const shot = document.querySelector(".shot");
   if (shot) {
     const fit = () => {
-      const w = shot.parentElement.clientWidth;
-      const s = Math.min(1, w / 1040);
+      const W = Number(shot.dataset.w || 1040);
+      const w = shot.clientWidth || shot.parentElement.clientWidth;
+      const s = Math.min(1, w / W);
       // On small screens keep it legible and let the right edge crop
       shot.style.setProperty("--s", String(Math.max(s, w < 600 ? 0.56 : s)));
     };
