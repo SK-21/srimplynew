@@ -16,12 +16,21 @@
     });
   }
 
-  // Hero search: type the name, show "before", then flip to "with Srimply"
-  const serp = document.querySelector(".serp");
-  if (serp) {
-    const tabs = [...serp.querySelectorAll('[role="tab"]')];
+  // Hero search page: scale the 1040px drawing to fit, then type, show "before", flip to "after"
+  const shot = document.querySelector(".shot");
+  if (shot) {
+    const fit = () => {
+      const w = shot.parentElement.clientWidth;
+      const s = Math.min(1, w / 1040);
+      // On small screens keep it legible and let the right edge crop
+      shot.style.setProperty("--s", String(Math.max(s, w < 600 ? 0.56 : s)));
+    };
+    fit();
+    addEventListener("resize", fit);
+
+    const tabs = [...document.querySelectorAll('.serp-toggle [role="tab"]')];
     const sets = tabs.map((t) => document.getElementById(t.getAttribute("aria-controls")));
-    const q = serp.querySelector(".serp-query");
+    const q = shot.querySelector(".serp-query");
     let auto = true;
     const show = (i, focus) => {
       tabs.forEach((t, j) => {
@@ -48,9 +57,13 @@
       const type = () => {
         q.textContent = text.slice(0, ++n);
         if (n < text.length) setTimeout(type, 70 + Math.random() * 60);
-        else setTimeout(() => { if (auto) show(0); setTimeout(() => { if (auto) show(1); }, 2200); }, 350);
+        else setTimeout(() => { if (auto) show(0); setTimeout(() => { if (auto) show(1); }, 2600); }, 350);
       };
-      setTimeout(type, 600);
+      // start when the window is on screen
+      const io = new IntersectionObserver((es) => {
+        if (es.some((e) => e.isIntersecting)) { io.disconnect(); setTimeout(type, 400); }
+      }, { threshold: 0.25 });
+      io.observe(shot);
     }
   }
 
