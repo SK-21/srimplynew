@@ -932,3 +932,9 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   .shot.shot-hero { height: calc(400px * var(--s)); }
   .shot-hero .gw { height: 400px; }
 }
+@media (max-width: 640px) and (max-height: 700px) {
+  .shot.shot-hero { height: calc(330px * var(--s)); }
+  .shot-hero .gw { height: 330px; }
+  .hero-split .hero-lede { margin-top: 10px; }
+  .hero-demo { margin-top: 16px; }
+}
