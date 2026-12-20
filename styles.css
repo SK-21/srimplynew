@@ -790,6 +790,33 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .v-b .tiers li:first-child { padding-left: 16px; }
 .v-b .proof-list { justify-content: center; }
 
+/* Phones: a phone-shaped Google window, fully visible, no right-edge crop */
+@media (max-width: 640px) {
+  .shot.shot-hero { height: calc(760px * var(--s)); }
+  .shot-hero .gw { width: 420px; height: 760px; }
+  .shot-hero .gw-top { padding: 14px 16px 8px; gap: 12px; }
+  .shot-hero .gw-dots, .shot-hero .gw-signin { display: none; }
+  .shot-hero .gw-search { flex: 1 1 auto; }
+  .shot-hero .gw-tabs { padding-left: 16px; gap: 18px; white-space: nowrap; overflow: hidden; }
+  .shot-hero .gw-body { padding: 16px 16px 0; }
+  .shot-hero .gw-left { width: 388px; }
+  .shot-hero .mosaic { width: 388px; height: 200px; grid-template-columns: 220px minmax(0, 1fr); grid-template-rows: 200px; }
+  .shot-hero .mosaic > * { height: 200px; }
+  .shot-hero .mosaic > :nth-child(n+3) { display: none; }
+  .shot-hero .gw-cols { width: 388px; grid-template-columns: minmax(0, 1fr); gap: 22px; }
+  .shot-hero .gw-side { order: -1; padding-left: 0; border-left: 0; }
+}
+
+/* Touch: every link and button at least 44px tall */
+@media (pointer: coarse) {
+  .hero-demo .serp-toggle button, .serp-toggle button { min-height: 44px; padding-inline: 18px; }
+  .email-mid { display: inline-block; min-height: 44px; line-height: 44px; }
+  .brand { padding-block: 8px; }
+  .footer-col a { display: inline-block; padding-block: 4px; min-height: 44px; line-height: 36px; }
+  .contact-band a:not(.btn), .contact-meta a, .follow a { display: inline-block; min-height: 44px; line-height: 44px; }
+  .nav-toggle { min-width: 44px; min-height: 44px; }
+}
+
 /* ---------- Responsive ---------- */
 @media (max-width: 1020px) {
   .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
