@@ -863,3 +863,72 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition-duration: 0s !important; animation: none !important; scroll-behavior: auto !important; }
 }
+
+/* ---------- Phone pass: small logo, everything centred, minimal ---------- */
+@media (max-width: 640px) {
+  .wm { font-size: 1.2rem; }
+  .footer .wm { font-size: 1.35rem; }
+  .nav { padding-block: 14px; }
+
+  /* Version 1 hero: headline, subheading, before/after, then the button */
+  .hero-split { min-height: 0; }
+  .hero-split .hero-inner { padding-block: 20px 36px; }
+  .hero-grid { display: flex; flex-direction: column; align-items: center; gap: 0; text-align: center; }
+  .hero-copy { display: contents; }
+  .hero-split .hero-title { order: 1; font-size: clamp(2.3rem, 11vw, 2.9rem); line-height: .98; }
+  .hero-split .hero-lede { order: 2; margin: 14px auto 0; max-width: 30ch; font-size: .98rem; line-height: 1.5; }
+  .hero-demo { order: 3; width: 100%; margin-top: 22px; }
+  .hero-split .hero-actions { order: 4; justify-content: center; margin-top: 22px; }
+  .hero-demo .serp-toggle { margin-bottom: 10px; }
+  .hero-demo .serp-toggle button { min-height: 36px; padding-inline: 16px; font-size: .82rem; }
+  .hero-demo .serp-caption { display: none; }
+  .shot.shot-hero { height: calc(470px * var(--s)); }
+  .shot-hero .gw { height: 470px; }
+
+  /* Every section centred */
+  .v-a .statement { min-height: 0; text-align: center; }
+  .v-a .statement .wrap { padding-block: 96px; }
+  .v-a .statement-title { font-size: clamp(2.3rem, 11vw, 3rem); margin-inline: auto; }
+  .v-a .proof-top { justify-items: center; text-align: center; }
+  .v-a .proof-h { margin-inline: auto; }
+  .v-a .tiers li, .v-a .tiers li:first-child, .v-a .tiers li:nth-child(3) { text-align: center; padding-inline: 10px; }
+  .v-a .proof-list { justify-content: center; }
+  .v-a .doing .h2 { text-align: center; }
+  .do-list li { flex-direction: column; align-items: center; text-align: center; gap: 6px; }
+  .do-name { font-size: clamp(2.2rem, 10vw, 2.8rem); }
+  .contact-band .wrap, .page-hero-inner { text-align: center; }
+  .contact-band .lede, .page-hero .lede { margin-inline: auto; }
+  .email-big { font-size: clamp(1.5rem, 7.4vw, 2rem); }
+  .contact-facts { text-align: center; justify-items: center; }
+  .story { text-align: center; }
+  .contact-card { text-align: center; }
+  .contact-card > div { display: flex; justify-content: center; }
+  .footer-top { text-align: center; justify-items: center; }
+  .footer-col { align-items: center; }
+  .footer-blurb { margin-inline: auto; }
+  .footer-word { margin-inline: auto; text-align: center; }
+  .footer-bottom { justify-content: center; text-align: center; }
+  .h2, .page-title { font-size: clamp(2rem, 9vw, 2.6rem); }
+}
+@media (max-width: 640px) {
+  .wm { font-size: 1.05rem; }
+  .contact-band .page-title, .page-hero .page-title { margin-inline: auto; text-align: center; }
+  .footer-top { display: flex; flex-direction: column; align-items: center; }
+  .footer-col { width: 100%; }
+  .footer-col a, .footer-col h2 { text-align: center; }
+}
+@media (max-width: 640px) {
+  .brand { padding-block: 12px; }
+  .hero-demo .serp-toggle button { min-height: 40px; }
+}
+/* "Your reputation, / built quietly." always on two lines */
+.hero-split .hero-title { font-size: clamp(2.6rem, 4.3vw, 4.9rem); }
+@media (max-width: 640px) {
+  .hero-title, .hero-split .hero-title { font-size: clamp(1.95rem, 9.4vw, 2.5rem); line-height: 1; }
+}
+.hero-split .hero-title { max-width: none; }
+@media (max-width: 640px) { .hero-title, .v-b .hero-title { max-width: none; } }
+@media (max-width: 640px) and (max-height: 760px) {
+  .shot.shot-hero { height: calc(400px * var(--s)); }
+  .shot-hero .gw { height: 400px; }
+}
