@@ -552,6 +552,45 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   overflow: hidden;
 }
 
+/* Profiles: a row of round logos, like the real panel */
+.profile-row { display: flex; gap: 14px; }
+.pi { width: 42px; height: 42px; border-radius: 50%; display: grid; place-items: center; flex: none; box-shadow: 0 1px 2px rgba(0,0,0,.12); }
+.pi svg { width: 22px; height: 22px; }
+.pi b { font: 700 17px/1 Arial, sans-serif; color: #fff; letter-spacing: -0.5px; margin-top: 1px; }
+.pi-li { background: #0a66c2; }
+.pi-x { background: #000; }
+.pi-x svg { width: 18px; height: 18px; }
+.pi-ig { background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285aeb 90%); }
+.pi-yt { background: #ff0033; }
+.pv .profile-row { gap: 12px; }
+
+/* Version A: principles over a storm painting instead of flat navy */
+.v-a .principles {
+  background:
+    linear-gradient(180deg, rgba(10,14,40,.55), rgba(10,14,40,.35) 40%, rgba(10,14,40,.6)),
+    url("img/sky-storm.jpg") center / cover no-repeat fixed,
+    #24302c;
+}
+.v-a .principles.grain::before { display: none; }
+@media (max-width: 760px), (hover: none) {
+  .v-a .principles { background-attachment: scroll; background-image: linear-gradient(180deg, rgba(10,14,40,.6), rgba(10,14,40,.45) 40%, rgba(10,14,40,.65)), url("img/sky-storm-sm.jpg"); }
+}
+.v-a .principle-list { border-top-color: rgba(255,255,255,.22); }
+.v-a .principle { border-bottom-color: rgba(255,255,255,.22); }
+.v-a .principle-note { color: rgba(255,255,255,.85); }
+.v-a .principle:last-child.lit .principle-name { color: #ffd9a8; }
+
+/* Version A: contact over the painting too, no flat blue */
+.v-a .contact-band {
+  color: var(--ink);
+  background:
+    linear-gradient(90deg, rgba(240,241,252,.7), rgba(240,241,252,.2) 75%),
+    url("img/sky-cumulus.jpg") center / cover no-repeat, #c9d3e6;
+}
+.v-a .contact-band .lede { color: var(--ink-soft); }
+.v-a .contact-facts { border-top-color: var(--line); }
+.v-a .fact-value { color: var(--ink-soft); }
+
 /* ---------- Version B: centred, light, easy to read ---------- */
 .v-b .hero-inner { align-items: center; text-align: center; }
 .v-b .hero-title { max-width: 12ch; }
